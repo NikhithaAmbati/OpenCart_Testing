@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="OpenCart_HomePageTest">
+        <classes>
+            <class name="com.qa.opencart.testcases.HomePageTest">
+
+            </class>
+        </classes>
+    </test>
+    <test verbose="2" preserve-order="true" name="OpenCart_LoginPageTest.java">
+        <classes>
+            <class name="com.qa.opencart.testcases.LoginPageTest">
+            </class>
+        </classes>
+    </test>
+    <test verbose="2" preserve-order="true" name="OpenCart_MyAccountPageTest.java">
+        <classes>
+            <class name="com.qa.opencart.testcases.MyAccountPageTest">
+            </class>
+        </classes>
+    </test>
+    <test verbose="2" preserve-order="true" name="OpenCart_ProductDetailsPageTest.java">
+        <classes>
+            <class name="com.qa.opencart.testcases.ProductDetailsPageTest">
+            </class>
+        </classes>
+    </test>
+    <test verbose="2" preserve-order="true" name="OpenCart_RegistrationPageTest.java">
+        <classes>
+            <class name="com.qa.opencart.testcases.RegisterPageTest">
+            </class>
+        </classes>
+    </test>
+</suite>
